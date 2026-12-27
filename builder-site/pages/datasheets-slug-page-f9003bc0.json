@@ -1,0 +1,312 @@
+{
+  "name": "page-f9003bc0",
+  "creation": "2026-12-27 13:50:27.308584",
+  "modified": "2026-12-27 14:15:30.720335",
+  "docstatus": 0,
+  "idx": 0,
+  "published": 0,
+  "staging": 0,
+  "page_name": "page-f9003bc0",
+  "route": "datasheets/:slug",
+  "dynamic_route": 1,
+  "is_standard": 0,
+  "is_template": 0,
+  "blocks": [],
+  "draft_blocks": [
+    {
+      "baseStyles": {
+        "alignItems": "center",
+        "backgroundColor": "var(--dsma-paper)",
+        "color": "var(--dsma-ink)",
+        "display": "flex",
+        "flexDirection": "column",
+        "flexShrink": 0,
+        "flexWrap": "nowrap",
+        "fontFamily": "var(--dsma-font-body)",
+        "minHeight": "100vh",
+        "width": "100%"
+      },
+      "blockId": "root",
+      "children": [
+        {
+          "baseStyles": {
+            "backgroundColor": "var(--dsma-paper)",
+            "borderBottom": "1px solid var(--dsma-line)",
+            "width": "100%"
+          },
+          "blockId": "d1b91085f",
+          "blockName": "Header",
+          "children": [
+            {
+              "baseStyles": {
+                "alignItems": "center",
+                "boxSizing": "border-box",
+                "display": "flex",
+                "gap": "20px",
+                "justifyContent": "space-between",
+                "margin": "0 auto",
+                "maxWidth": "1240px",
+                "padding": "12px 32px",
+                "width": "100%"
+              },
+              "blockId": "8aba7e72e",
+              "children": [
+                {
+                  "baseStyles": {
+                    "minWidth": "0px"
+                  },
+                  "blockId": "a9dec0087",
+                  "children": [
+                    {
+                      "attributes": {
+                        "href": "/home"
+                      },
+                      "baseStyles": {
+                        "color": "var(--dsma-ink)",
+                        "display": "block",
+                        "fontFamily": "var(--dsma-font-heading)",
+                        "fontSize": "28px",
+                        "hover:color": "var(--dsma-link)",
+                        "lineHeight": "1.05",
+                        "textDecoration": "none"
+                      },
+                      "blockId": "d74c65572",
+                      "element": "a",
+                      "innerHTML": "datasheet.ma"
+                    },
+                    {
+                      "baseStyles": {
+                        "color": "var(--dsma-muted)",
+                        "fontSize": "13px",
+                        "lineHeight": "1.35",
+                        "margin": "2px 0 0"
+                      },
+                      "blockId": "2c7503ce6",
+                      "element": "p",
+                      "innerHTML": "MA Material, DY Datasheet"
+                    }
+                  ],
+                  "element": "div"
+                },
+                {
+                  "attributes": {
+                    "href": "/home#results"
+                  },
+                  "baseStyles": {
+                    "color": "var(--dsma-link)",
+                    "fontSize": "16px",
+                    "fontWeight": "500",
+                    "hover:color": "var(--dsma-ink)",
+                    "padding": "12px 0",
+                    "textDecoration": "underline",
+                    "textUnderlineOffset": "4px"
+                  },
+                  "blockId": "a3c24df1c",
+                  "element": "a",
+                  "innerHTML": "All datasheets"
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "padding": "10px 20px"
+              }
+            }
+          ],
+          "element": "header"
+        },
+        {
+          "baseStyles": {
+            "boxSizing": "border-box",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "14px",
+            "margin": "0 auto",
+            "maxWidth": "1240px",
+            "padding": "72px 32px 96px",
+            "width": "100%"
+          },
+          "blockId": "854f8a954",
+          "blockName": "Entry Details",
+          "children": [
+            {
+              "baseStyles": {
+                "color": "var(--dsma-ink)",
+                "fontFamily": "var(--dsma-font-heading)",
+                "fontSize": "76px",
+                "fontWeight": "400",
+                "lineHeight": "1",
+                "margin": "0 0 12px",
+                "overflowWrap": "anywhere"
+              },
+              "blockId": "11a5c649e",
+              "blockName": "Title",
+              "dynamicValues": [
+                {
+                  "comesFrom": "dataScript",
+                  "key": "builder_collections.entry.title",
+                  "property": "innerHTML",
+                  "type": "key"
+                }
+              ],
+              "element": "h1",
+              "innerHTML": "Title",
+              "mobileStyles": {
+                "fontSize": "44px"
+              },
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.title"
+              }
+            },
+            {
+              "baseStyles": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "blockId": "f930a1c23",
+              "blockName": "Manufacturer",
+              "dynamicValues": [
+                {
+                  "comesFrom": "dataScript",
+                  "key": "builder_collections.entry.manufacturer",
+                  "property": "innerHTML",
+                  "type": "key"
+                }
+              ],
+              "element": "p",
+              "innerHTML": "Manufacturer",
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.manufacturer"
+              }
+            },
+            {
+              "baseStyles": {
+                "color": "var(--dsma-muted)",
+                "fontSize": "18px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "blockId": "e953e24c2",
+              "blockName": "Category",
+              "dynamicValues": [
+                {
+                  "comesFrom": "dataScript",
+                  "key": "builder_collections.entry.category",
+                  "property": "innerHTML",
+                  "type": "key"
+                }
+              ],
+              "element": "p",
+              "innerHTML": "Category",
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.category"
+              }
+            },
+            {
+              "baseStyles": {
+                "color": "var(--dsma-muted)",
+                "fontSize": "18px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "blockId": "2537e15aa",
+              "blockName": "Material type",
+              "dynamicValues": [
+                {
+                  "key": "builder_collections.entry.material_type",
+                  "property": "innerHTML",
+                  "type": "key"
+                }
+              ],
+              "element": "p",
+              "innerHTML": "Material type",
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.material_type"
+              }
+            },
+            {
+              "baseStyles": {
+                "color": "var(--dsma-muted)",
+                "fontSize": "18px",
+                "lineHeight": "1.6",
+                "margin": "8px 0 0",
+                "maxWidth": "65ch"
+              },
+              "blockId": "e132ae808",
+              "blockName": "Description",
+              "dynamicValues": [
+                {
+                  "comesFrom": "dataScript",
+                  "key": "builder_collections.entry.description",
+                  "property": "innerHTML",
+                  "type": "key"
+                }
+              ],
+              "element": "p",
+              "innerHTML": "Description",
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.description"
+              }
+            },
+            {
+              "attributes": {
+                "rel": "noopener",
+                "target": "_blank"
+              },
+              "baseStyles": {
+                "alignItems": "center",
+                "alignSelf": "flex-start",
+                "backgroundColor": "var(--dsma-yellow)",
+                "borderRadius": "2px",
+                "color": "#14123A",
+                "display": "inline-flex",
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "hover:backgroundColor": "#F0C000",
+                "justifyContent": "center",
+                "margin": "20px 0 0",
+                "minHeight": "56px",
+                "padding": "0 40px",
+                "textDecoration": "none",
+                "transition": "background-color .2s ease"
+              },
+              "blockId": "5e2150a51",
+              "blockName": "Open PDF",
+              "dynamicValues": [
+                {
+                  "key": "builder_collections.entry.pdf_link",
+                  "property": "href",
+                  "type": "attribute"
+                }
+              ],
+              "element": "a",
+              "innerHTML": "Open PDF",
+              "visibilityCondition": {
+                "comesFrom": "dataScript",
+                "key": "builder_collections.entry.pdf_link"
+              }
+            }
+          ],
+          "element": "div",
+          "mobileStyles": {
+            "padding": "44px 20px 64px"
+          }
+        }
+      ],
+      "draggable": false,
+      "element": "div",
+      "originalElement": "body"
+    }
+  ],
+  "page_title": "Datasheets",
+  "authenticated_access": 0,
+  "disable_indexing": 0,
+  "doctype": "Builder Page",
+  "client_scripts": []
+}
