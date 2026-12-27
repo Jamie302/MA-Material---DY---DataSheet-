@@ -1,0 +1,9 @@
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .dsma-drift { animation: dsma-drift linear both; animation-timeline: view(); }
+  }
+}
+@keyframes dsma-drift {
+  from { transform: translateY(-7%) scale(1.15); }
+  to { transform: translateY(7%) scale(1.15); }
+}
