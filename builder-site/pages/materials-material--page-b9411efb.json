@@ -1,0 +1,1452 @@
+{
+  "name": "page-b9411efb",
+  "creation": "2026-12-27 17:35:14.477243",
+  "modified": "2026-12-27 17:37:33.248848",
+  "docstatus": 0,
+  "idx": 0,
+  "published": 0,
+  "staging": 0,
+  "page_name": "page-b9411efb",
+  "route": "materials/<material>",
+  "dynamic_route": 1,
+  "is_standard": 0,
+  "is_template": 0,
+  "blocks": [],
+  "draft_blocks": [
+    {
+      "baseStyles": {
+        "alignItems": "center",
+        "backgroundColor": "var(--dsma-paper)",
+        "color": "var(--dsma-ink)",
+        "display": "flex",
+        "flexDirection": "column",
+        "fontFamily": "var(--dsma-font-body)",
+        "fontSize": "16px",
+        "lineHeight": "1.55",
+        "width": "100%"
+      },
+      "blockId": "root",
+      "blockName": "body",
+      "children": [
+        {
+          "baseStyles": {
+            "backgroundColor": "var(--dsma-paper)",
+            "borderBottom": "1px solid var(--dsma-line)",
+            "position": "sticky",
+            "top": "0",
+            "width": "100%",
+            "zIndex": "20"
+          },
+          "blockId": "de15ee9b2",
+          "blockName": "Header",
+          "children": [
+            {
+              "baseStyles": {
+                "alignItems": "center",
+                "boxSizing": "border-box",
+                "display": "flex",
+                "gap": "36px",
+                "justifyContent": "space-between",
+                "margin": "0 auto",
+                "maxWidth": "1240px",
+                "padding": "12px 32px",
+                "width": "100%"
+              },
+              "blockId": "7569f30fe",
+              "children": [
+                {
+                  "baseStyles": {
+                    "minWidth": "0px"
+                  },
+                  "blockId": "20277a942",
+                  "blockName": "Wordmark",
+                  "children": [
+                    {
+                      "attributes": {
+                        "href": "/home"
+                      },
+                      "baseStyles": {
+                        "color": "var(--dsma-ink)",
+                        "display": "block",
+                        "fontFamily": "var(--dsma-font-heading)",
+                        "fontSize": "28px",
+                        "fontWeight": "400",
+                        "hover:color": "var(--dsma-link)",
+                        "lineHeight": "1.05",
+                        "textDecoration": "none",
+                        "transition": "color .2s ease"
+                      },
+                      "blockId": "a010440a2",
+                      "element": "a",
+                      "innerHTML": "datasheet.ma"
+                    },
+                    {
+                      "baseStyles": {
+                        "color": "var(--dsma-muted)",
+                        "fontSize": "13px",
+                        "lineHeight": "1.35",
+                        "margin": "2px 0 0"
+                      },
+                      "blockId": "12a71e2f2",
+                      "element": "p",
+                      "innerHTML": "MA Material, DY Datasheet"
+                    }
+                  ],
+                  "element": "div"
+                },
+                {
+                  "attributes": {
+                    "aria-label": "Main"
+                  },
+                  "baseStyles": {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "gap": "28px",
+                    "marginLeft": "auto"
+                  },
+                  "blockId": "f4802b404",
+                  "children": [
+                    {
+                      "attributes": {
+                        "href": "/home#materials"
+                      },
+                      "baseStyles": {
+                        "backgroundImage": "linear-gradient(currentColor, currentColor)",
+                        "backgroundPosition": "left 8px bottom 8px",
+                        "backgroundRepeat": "no-repeat",
+                        "backgroundSize": "0% 2px",
+                        "color": "var(--dsma-ink)",
+                        "fontSize": "16px",
+                        "fontWeight": "500",
+                        "hover:backgroundSize": "100% 2px",
+                        "hover:color": "var(--dsma-link)",
+                        "padding": "12px 0",
+                        "textDecoration": "none",
+                        "transition": "all .2s ease",
+                        "whiteSpace": "nowrap"
+                      },
+                      "blockId": "ba48aa6d4",
+                      "element": "a",
+                      "innerHTML": "Material type",
+                      "tabletStyles": {
+                        "fontSize": "15px"
+                      }
+                    },
+                    {
+                      "attributes": {
+                        "href": "/home#categories"
+                      },
+                      "baseStyles": {
+                        "backgroundImage": "linear-gradient(currentColor, currentColor)",
+                        "backgroundPosition": "left 8px bottom 8px",
+                        "backgroundRepeat": "no-repeat",
+                        "backgroundSize": "0% 2px",
+                        "color": "var(--dsma-ink)",
+                        "fontSize": "16px",
+                        "fontWeight": "500",
+                        "hover:backgroundSize": "100% 2px",
+                        "hover:color": "var(--dsma-link)",
+                        "padding": "12px 0",
+                        "textDecoration": "none",
+                        "transition": "all .2s ease",
+                        "whiteSpace": "nowrap"
+                      },
+                      "blockId": "76cc25c5d",
+                      "element": "a",
+                      "innerHTML": "Categories",
+                      "tabletStyles": {
+                        "fontSize": "15px"
+                      }
+                    },
+                    {
+                      "attributes": {
+                        "href": "/home#manufacturers"
+                      },
+                      "baseStyles": {
+                        "backgroundImage": "linear-gradient(currentColor, currentColor)",
+                        "backgroundPosition": "left 8px bottom 8px",
+                        "backgroundRepeat": "no-repeat",
+                        "backgroundSize": "0% 2px",
+                        "color": "var(--dsma-ink)",
+                        "fontSize": "16px",
+                        "fontWeight": "500",
+                        "hover:backgroundSize": "100% 2px",
+                        "hover:color": "var(--dsma-link)",
+                        "padding": "12px 0",
+                        "textDecoration": "none",
+                        "transition": "all .2s ease",
+                        "whiteSpace": "nowrap"
+                      },
+                      "blockId": "ce9e70c92",
+                      "element": "a",
+                      "innerHTML": "Manufacturers",
+                      "tabletStyles": {
+                        "fontSize": "15px"
+                      }
+                    },
+                    {
+                      "attributes": {
+                        "href": "/home#index"
+                      },
+                      "baseStyles": {
+                        "backgroundImage": "linear-gradient(currentColor, currentColor)",
+                        "backgroundPosition": "left 8px bottom 8px",
+                        "backgroundRepeat": "no-repeat",
+                        "backgroundSize": "0% 2px",
+                        "color": "var(--dsma-ink)",
+                        "fontSize": "16px",
+                        "fontWeight": "500",
+                        "hover:backgroundSize": "100% 2px",
+                        "hover:color": "var(--dsma-link)",
+                        "padding": "12px 0",
+                        "textDecoration": "none",
+                        "transition": "all .2s ease",
+                        "whiteSpace": "nowrap"
+                      },
+                      "blockId": "578369710",
+                      "element": "a",
+                      "innerHTML": "Browse A to Z",
+                      "tabletStyles": {
+                        "fontSize": "15px"
+                      }
+                    }
+                  ],
+                  "element": "nav",
+                  "mobileStyles": {
+                    "display": "flex",
+                    "flex": "0 0 100%",
+                    "gap": "20px",
+                    "marginLeft": "0",
+                    "order": "3",
+                    "overflowX": "auto"
+                  },
+                  "tabletStyles": {
+                    "flex": "0 0 100%",
+                    "gap": "28px",
+                    "marginLeft": "0",
+                    "order": "3"
+                  }
+                },
+                {
+                  "attributes": {
+                    "href": "/home"
+                  },
+                  "baseStyles": {
+                    "alignItems": "center",
+                    "backgroundColor": "var(--dsma-yellow)",
+                    "border": "0",
+                    "borderRadius": "2px",
+                    "color": "#14123A",
+                    "cursor": "pointer",
+                    "display": "inline-flex",
+                    "flexShrink": "0",
+                    "fontFamily": "var(--dsma-font-body)",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "gap": "8px",
+                    "hover:backgroundColor": "#F0C000",
+                    "justifyContent": "center",
+                    "lineHeight": "1.2",
+                    "minHeight": "46px",
+                    "padding": "0 20px",
+                    "textDecoration": "none",
+                    "transition": "background-color .2s ease",
+                    "whiteSpace": "nowrap"
+                  },
+                  "blockId": "80d68200d",
+                  "children": [
+                    {
+                      "baseStyles": {
+                        "alignItems": "center",
+                        "color": "#14123A",
+                        "display": "inline-flex",
+                        "flexShrink": "0",
+                        "height": "18px",
+                        "justifyContent": "center",
+                        "lineHeight": "0",
+                        "width": "18px"
+                      },
+                      "blockId": "ec8efd9d4",
+                      "blockName": "Icon: upload",
+                      "children": [],
+                      "customAttributes": {
+                        "data-lucide": "upload"
+                      },
+                      "element": "svg",
+                      "innerHTML": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 3v12\" /> <path d=\"m17 8-5-5-5 5\" /> <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" /> </svg>",
+                      "mobileStyles": {
+                        "height": "16px",
+                        "width": "16px"
+                      }
+                    },
+                    {
+                      "blockId": "c0ef8efb4",
+                      "element": "span",
+                      "innerHTML": "Upload datasheets"
+                    }
+                  ],
+                  "classes": [
+                    "dsma-upload-open"
+                  ],
+                  "dynamicValues": [
+                    {
+                      "key": "upload_href",
+                      "property": "href",
+                      "type": "attribute"
+                    }
+                  ],
+                  "element": "a",
+                  "mobileStyles": {
+                    "fontSize": "14px",
+                    "gap": "6px",
+                    "minHeight": "44px",
+                    "padding": "0 11px"
+                  },
+                  "tabletStyles": {
+                    "fontSize": "15px",
+                    "padding": "0 16px"
+                  }
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "flexWrap": "wrap",
+                "gap": "4px 8px",
+                "padding": "10px 20px 0"
+              },
+              "tabletStyles": {
+                "flexWrap": "wrap",
+                "gap": "4px 20px",
+                "padding": "10px 32px 0"
+              }
+            }
+          ],
+          "element": "header"
+        },
+        {
+          "baseStyles": {
+            "alignItems": "center",
+            "backgroundColor": "#0C0A30",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-end",
+            "minHeight": "440px",
+            "overflow": "hidden",
+            "position": "relative",
+            "width": "100%"
+          },
+          "blockId": "763e0df4f",
+          "blockName": "Title band",
+          "children": [
+            {
+              "attributes": {
+                "alt": "Circuit board with chips, resistors and capacitors under blue and orange light",
+                "src": "https://images.unsplash.com/photo-1562408590-e32931084e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ4ODMxfDB8MXxzZWFyY2h8MXx8bWljcm9jaGlwfGVufDB8MHx8fDE3OTgzNzk0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1920"
+              },
+              "baseStyles": {
+                "height": "100%",
+                "left": "0px",
+                "objectFit": "cover",
+                "position": "absolute",
+                "top": "0px",
+                "width": "100%"
+              },
+              "blockId": "1c0fd4cfb",
+              "classes": [
+                "dsma-drift"
+              ],
+              "element": "img"
+            },
+            {
+              "baseStyles": {
+                "backgroundColor": "rgba(12,10,48,.72)",
+                "height": "100%",
+                "left": "0px",
+                "position": "absolute",
+                "top": "0px",
+                "width": "100%"
+              },
+              "blockId": "4d56ec5c0",
+              "blockName": "Scrim",
+              "customAttributes": {
+                "aria-hidden": "true"
+              },
+              "element": "div"
+            },
+            {
+              "baseStyles": {
+                "boxSizing": "border-box",
+                "maxWidth": "1240px",
+                "padding": "72px 32px 56px",
+                "position": "relative",
+                "width": "100%",
+                "zIndex": "1"
+              },
+              "blockId": "9cbee8658",
+              "children": [
+                {
+                  "baseStyles": {
+                    "color": "#FFFFFF",
+                    "fontFamily": "var(--dsma-font-heading)",
+                    "fontSize": "76px",
+                    "fontWeight": "400",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "1",
+                    "margin": "0px",
+                    "maxWidth": "900px",
+                    "overflowWrap": "break-word"
+                  },
+                  "blockId": "5722b5aa4",
+                  "dynamicValues": [
+                    {
+                      "key": "material_name",
+                      "property": "innerHTML",
+                      "type": "key"
+                    }
+                  ],
+                  "element": "h1",
+                  "innerHTML": "Silicon",
+                  "mobileStyles": {
+                    "fontSize": "42px",
+                    "maxWidth": "100%"
+                  },
+                  "tabletStyles": {
+                    "fontSize": "56px"
+                  }
+                },
+                {
+                  "baseStyles": {
+                    "color": "rgba(255,255,255,.88)",
+                    "fontSize": "19px",
+                    "lineHeight": "1.5",
+                    "margin": "18px 0 0",
+                    "maxWidth": "60ch"
+                  },
+                  "blockId": "368cc4950",
+                  "dynamicValues": [
+                    {
+                      "key": "material_text",
+                      "property": "innerHTML",
+                      "type": "key"
+                    }
+                  ],
+                  "element": "p",
+                  "innerHTML": "The standard semiconductor for most electronic parts.",
+                  "mobileStyles": {
+                    "fontSize": "17px",
+                    "margin": "14px 0 0"
+                  }
+                },
+                {
+                  "attributes": {
+                    "action": "#results",
+                    "method": "get",
+                    "role": "search"
+                  },
+                  "baseStyles": {
+                    "margin": "36px 0 0",
+                    "maxWidth": "860px",
+                    "width": "100%"
+                  },
+                  "blockId": "05285c837",
+                  "children": [
+                    {
+                      "attributes": {
+                        "for": "dsma-q"
+                      },
+                      "baseStyles": {
+                        "color": "#FFFFFF",
+                        "display": "block",
+                        "fontSize": "15px",
+                        "fontWeight": "500",
+                        "lineHeight": "1.4",
+                        "margin": "0 0 8px"
+                      },
+                      "blockId": "ff3a9baac",
+                      "dynamicValues": [
+                        {
+                          "key": "search_label",
+                          "property": "innerHTML",
+                          "type": "key"
+                        }
+                      ],
+                      "element": "label",
+                      "innerHTML": "Part number in this material"
+                    },
+                    {
+                      "baseStyles": {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "width": "100%"
+                      },
+                      "blockId": "2ee3541dc",
+                      "children": [
+                        {
+                          "attributes": {
+                            "autocomplete": "off",
+                            "id": "dsma-q",
+                            "name": "q",
+                            "placeholder": "Part number",
+                            "spellcheck": "false",
+                            "type": "search"
+                          },
+                          "baseStyles": {
+                            "appearance": "none",
+                            "backgroundColor": "#FFFFFF",
+                            "border": "0",
+                            "borderRadius": "0px",
+                            "boxSizing": "border-box",
+                            "color": "#14123A",
+                            "flex": "1 1 auto",
+                            "focus:boxShadow": "inset 0 0 0 3px var(--dsma-yellow)",
+                            "focus:outline": "none",
+                            "fontFamily": "var(--dsma-font-body)",
+                            "fontSize": "20px",
+                            "height": "68px",
+                            "lineHeight": "1.3",
+                            "minWidth": "0px",
+                            "padding": "0 22px",
+                            "transition": "box-shadow .2s ease",
+                            "width": "100%"
+                          },
+                          "blockId": "b35fabf6e",
+                          "dynamicValues": [
+                            {
+                              "key": "search_term",
+                              "property": "value",
+                              "type": "attribute"
+                            }
+                          ],
+                          "element": "input",
+                          "mobileStyles": {
+                            "flex": "0 0 68px",
+                            "padding": "0 18px"
+                          }
+                        },
+                        {
+                          "attributes": {
+                            "type": "submit"
+                          },
+                          "baseStyles": {
+                            "alignItems": "center",
+                            "backgroundColor": "var(--dsma-yellow)",
+                            "border": "0",
+                            "borderRadius": "0px",
+                            "color": "#14123A",
+                            "cursor": "pointer",
+                            "display": "inline-flex",
+                            "flexShrink": "0",
+                            "fontFamily": "var(--dsma-font-body)",
+                            "fontSize": "20px",
+                            "fontWeight": "600",
+                            "height": "68px",
+                            "hover:backgroundColor": "#F0C000",
+                            "justifyContent": "center",
+                            "lineHeight": "1.2",
+                            "padding": "0 44px",
+                            "transition": "background-color .2s ease",
+                            "whiteSpace": "nowrap"
+                          },
+                          "blockId": "863b33120",
+                          "element": "button",
+                          "innerHTML": "Search",
+                          "mobileStyles": {
+                            "height": "60px",
+                            "width": "100%"
+                          }
+                        }
+                      ],
+                      "element": "div",
+                      "mobileStyles": {
+                        "flexDirection": "column",
+                        "gap": "8px"
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "dsma-search"
+                  ],
+                  "element": "form",
+                  "mobileStyles": {
+                    "margin": "26px 0 0"
+                  },
+                  "visibilityCondition": {
+                    "comesFrom": "dataScript",
+                    "key": "material_found"
+                  }
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "padding": "52px 20px 32px"
+              }
+            }
+          ],
+          "element": "section",
+          "mobileStyles": {
+            "minHeight": "400px"
+          }
+        },
+        {
+          "attributes": {
+            "id": "results"
+          },
+          "baseStyles": {
+            "alignItems": "center",
+            "backgroundColor": "var(--dsma-paper)",
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "80px 0px",
+            "scrollMarginTop": "80px",
+            "width": "100%"
+          },
+          "blockId": "32088eb54",
+          "blockName": "Datasheets",
+          "children": [
+            {
+              "baseStyles": {
+                "boxSizing": "border-box",
+                "maxWidth": "1240px",
+                "padding": "0px 32px",
+                "width": "100%"
+              },
+              "blockId": "ac2b2d828",
+              "children": [
+                {
+                  "baseStyles": {
+                    "alignItems": "baseline",
+                    "display": "flex",
+                    "flexWrap": "wrap",
+                    "gap": "8px 24px",
+                    "justifyContent": "space-between",
+                    "margin": "0 0 28px"
+                  },
+                  "blockId": "78fbacd5a",
+                  "children": [
+                    {
+                      "baseStyles": {
+                        "color": "var(--dsma-ink)",
+                        "fontFamily": "var(--dsma-font-heading)",
+                        "fontSize": "40px",
+                        "fontWeight": "400",
+                        "letterSpacing": "normal",
+                        "lineHeight": "1.1",
+                        "margin": "0px",
+                        "minWidth": "0px",
+                        "overflowWrap": "anywhere"
+                      },
+                      "blockId": "e8827d62b",
+                      "dynamicValues": [
+                        {
+                          "key": "results_title",
+                          "property": "innerHTML",
+                          "type": "key"
+                        }
+                      ],
+                      "element": "h2",
+                      "innerHTML": "Datasheets",
+                      "mobileStyles": {
+                        "fontSize": "30px"
+                      }
+                    },
+                    {
+                      "attributes": {
+                        "href": "#results"
+                      },
+                      "baseStyles": {
+                        "color": "var(--dsma-link)",
+                        "focus-visible:outline": "2px solid var(--dsma-link)",
+                        "focus-visible:outlineOffset": "4px",
+                        "fontSize": "16px",
+                        "fontWeight": "500",
+                        "hover:color": "var(--dsma-ink)",
+                        "textDecoration": "underline",
+                        "textUnderlineOffset": "4px",
+                        "transition": "color .2s ease"
+                      },
+                      "blockId": "15c7b83b5",
+                      "dynamicValues": [
+                        {
+                          "key": "clear_url",
+                          "property": "href",
+                          "type": "attribute"
+                        }
+                      ],
+                      "element": "a",
+                      "innerHTML": "Clear search",
+                      "visibilityCondition": {
+                        "comesFrom": "dataScript",
+                        "key": "is_searching"
+                      }
+                    }
+                  ],
+                  "element": "div",
+                  "mobileStyles": {
+                    "margin": "0 0 20px"
+                  }
+                },
+                {
+                  "baseStyles": {
+                    "borderTop": "2px solid var(--dsma-ink)",
+                    "width": "100%"
+                  },
+                  "blockId": "e18eb65af",
+                  "blockName": "Sheet list",
+                  "children": [
+                    {
+                      "baseStyles": {
+                        "alignItems": "center",
+                        "borderBottom": "1px solid var(--dsma-line)",
+                        "columnGap": "24px",
+                        "display": "grid",
+                        "gridTemplateColumns": "minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 2fr) 88px",
+                        "padding": "10px 0",
+                        "width": "100%"
+                      },
+                      "blockId": "d06cf0c42",
+                      "blockName": "Column labels",
+                      "children": [
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "1.4"
+                          },
+                          "blockId": "b4aa935ee",
+                          "element": "span",
+                          "innerHTML": "Part number"
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "1.4"
+                          },
+                          "blockId": "0e9c4d6a2",
+                          "element": "span",
+                          "innerHTML": "Manufacturer"
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "1.4"
+                          },
+                          "blockId": "00ed4c232",
+                          "element": "span",
+                          "innerHTML": "Category"
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "1.4"
+                          },
+                          "blockId": "02247c013",
+                          "element": "span",
+                          "innerHTML": "Added"
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "14px",
+                            "fontWeight": "500",
+                            "lineHeight": "1.4"
+                          },
+                          "blockId": "a01ba3ff6",
+                          "element": "span",
+                          "innerHTML": "PDF"
+                        }
+                      ],
+                      "element": "div",
+                      "mobileStyles": {
+                        "display": "none"
+                      },
+                      "tabletStyles": {
+                        "columnGap": "16px"
+                      }
+                    },
+                    {
+                      "baseStyles": {
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "width": "100%"
+                      },
+                      "blockId": "c9c3b6f58",
+                      "children": [
+                        {
+                          "baseStyles": {
+                            "alignItems": "baseline",
+                            "borderBottom": "1px solid var(--dsma-line)",
+                            "columnGap": "24px",
+                            "display": "grid",
+                            "gridTemplateColumns": "minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 2fr) 88px",
+                            "hover:backgroundColor": "var(--dsma-tint)",
+                            "padding": "14px 0",
+                            "transition": "background-color .2s ease",
+                            "width": "100%"
+                          },
+                          "blockId": "88590cefd",
+                          "children": [
+                            {
+                              "attributes": {
+                                "href": "#results"
+                              },
+                              "baseStyles": {
+                                "color": "var(--dsma-link)",
+                                "focus-visible:outline": "2px solid var(--dsma-link)",
+                                "focus-visible:outlineOffset": "3px",
+                                "fontFamily": "var(--dsma-font-heading)",
+                                "fontSize": "24px",
+                                "fontWeight": "400",
+                                "hover:color": "var(--dsma-ink)",
+                                "hover:textDecoration": "underline",
+                                "hover:textUnderlineOffset": "4px",
+                                "lineHeight": "1.2",
+                                "minWidth": "0px",
+                                "overflowWrap": "anywhere",
+                                "textDecoration": "none",
+                                "transition": "color .2s ease"
+                              },
+                              "blockId": "3814157e7",
+                              "dynamicValues": [
+                                {
+                                  "key": "part",
+                                  "property": "innerHTML",
+                                  "type": "key"
+                                },
+                                {
+                                  "key": "page_url",
+                                  "property": "href",
+                                  "type": "attribute"
+                                }
+                              ],
+                              "element": "a",
+                              "innerHTML": "Part number",
+                              "mobileStyles": {
+                                "gridColumn": "1",
+                                "gridRow": "1"
+                              }
+                            },
+                            {
+                              "baseStyles": {
+                                "color": "var(--dsma-ink)",
+                                "fontSize": "16px",
+                                "lineHeight": "1.45",
+                                "minWidth": "0px",
+                                "overflowWrap": "anywhere"
+                              },
+                              "blockId": "78007c7a1",
+                              "dynamicValues": [
+                                {
+                                  "key": "maker",
+                                  "property": "innerHTML",
+                                  "type": "key"
+                                }
+                              ],
+                              "element": "span",
+                              "innerHTML": "Manufacturer",
+                              "mobileStyles": {
+                                "fontSize": "15px",
+                                "gridColumn": "1",
+                                "gridRow": "2"
+                              }
+                            },
+                            {
+                              "baseStyles": {
+                                "color": "var(--dsma-ink)",
+                                "fontSize": "16px",
+                                "lineHeight": "1.45",
+                                "minWidth": "0px",
+                                "overflowWrap": "anywhere"
+                              },
+                              "blockId": "dc8d1b5c3",
+                              "dynamicValues": [
+                                {
+                                  "key": "kind",
+                                  "property": "innerHTML",
+                                  "type": "key"
+                                }
+                              ],
+                              "element": "span",
+                              "innerHTML": "Category",
+                              "mobileStyles": {
+                                "color": "var(--dsma-muted)",
+                                "fontSize": "15px",
+                                "gridColumn": "1",
+                                "gridRow": "3"
+                              }
+                            },
+                            {
+                              "baseStyles": {
+                                "color": "var(--dsma-muted)",
+                                "fontSize": "16px",
+                                "fontVariantNumeric": "tabular-nums",
+                                "lineHeight": "1.45",
+                                "minWidth": "0px",
+                                "overflowWrap": "anywhere"
+                              },
+                              "blockId": "d7b723f9c",
+                              "dynamicValues": [
+                                {
+                                  "key": "added",
+                                  "property": "innerHTML",
+                                  "type": "key"
+                                }
+                              ],
+                              "element": "span",
+                              "innerHTML": "Added",
+                              "mobileStyles": {
+                                "fontSize": "15px",
+                                "gridColumn": "2",
+                                "gridRow": "2",
+                                "textAlign": "right"
+                              }
+                            },
+                            {
+                              "attributes": {
+                                "href": "#results",
+                                "rel": "noopener",
+                                "target": "_blank"
+                              },
+                              "baseStyles": {
+                                "color": "var(--dsma-link)",
+                                "focus-visible:outline": "2px solid var(--dsma-link)",
+                                "focus-visible:outlineOffset": "3px",
+                                "fontSize": "16px",
+                                "fontWeight": "500",
+                                "hover:color": "var(--dsma-ink)",
+                                "lineHeight": "1.5",
+                                "textDecoration": "underline",
+                                "textUnderlineOffset": "4px",
+                                "transition": "color .2s ease",
+                                "whiteSpace": "nowrap"
+                              },
+                              "blockId": "be90a951a",
+                              "dynamicValues": [
+                                {
+                                  "key": "pdf_url",
+                                  "property": "href",
+                                  "type": "attribute"
+                                }
+                              ],
+                              "element": "a",
+                              "innerHTML": "Open PDF",
+                              "mobileStyles": {
+                                "gridColumn": "2",
+                                "gridRow": "1",
+                                "textAlign": "right"
+                              }
+                            }
+                          ],
+                          "element": "div",
+                          "mobileStyles": {
+                            "columnGap": "16px",
+                            "gridTemplateColumns": "minmax(0, 1fr) auto",
+                            "padding": "14px 0",
+                            "rowGap": "2px"
+                          },
+                          "tabletStyles": {
+                            "columnGap": "16px"
+                          }
+                        }
+                      ],
+                      "dataKey": {
+                        "key": "sheets",
+                        "property": "innerHTML",
+                        "type": "key"
+                      },
+                      "element": "div",
+                      "isRepeaterBlock": true
+                    }
+                  ],
+                  "element": "div",
+                  "visibilityCondition": {
+                    "comesFrom": "dataScript",
+                    "key": "has_sheets"
+                  }
+                },
+                {
+                  "baseStyles": {
+                    "alignItems": "flex-start",
+                    "border": "1px solid var(--dsma-line)",
+                    "borderBottom": "1px solid var(--dsma-line)",
+                    "borderTop": "1px solid var(--dsma-line)",
+                    "boxSizing": "border-box",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "16px",
+                    "padding": "36px 32px",
+                    "width": "100%"
+                  },
+                  "blockId": "6af16f4c7",
+                  "blockName": "Empty state",
+                  "children": [
+                    {
+                      "baseStyles": {
+                        "alignItems": "center",
+                        "color": "var(--dsma-link)",
+                        "display": "inline-flex",
+                        "flexShrink": "0",
+                        "height": "28px",
+                        "justifyContent": "center",
+                        "lineHeight": "0",
+                        "width": "28px"
+                      },
+                      "blockId": "cd9a3fc2f",
+                      "blockName": "Icon: file-text",
+                      "children": [],
+                      "customAttributes": {
+                        "data-lucide": "file-text"
+                      },
+                      "element": "svg",
+                      "innerHTML": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\" /> <path d=\"M14 2v5a1 1 0 0 0 1 1h5\" /> <path d=\"M10 9H8\" /> <path d=\"M16 13H8\" /> <path d=\"M16 17H8\" /> </svg>"
+                    },
+                    {
+                      "baseStyles": {
+                        "minWidth": "0px"
+                      },
+                      "blockId": "6620ff3b3",
+                      "children": [
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-ink)",
+                            "fontFamily": "var(--dsma-font-heading)",
+                            "fontSize": "26px",
+                            "fontWeight": "400",
+                            "lineHeight": "1.2",
+                            "margin": "0px",
+                            "overflowWrap": "anywhere"
+                          },
+                          "blockId": "26ed941b1",
+                          "dynamicValues": [
+                            {
+                              "key": "empty_title",
+                              "property": "innerHTML",
+                              "type": "key"
+                            }
+                          ],
+                          "element": "h3",
+                          "innerHTML": "No datasheets yet",
+                          "mobileStyles": {
+                            "fontSize": "23px"
+                          }
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "var(--dsma-muted)",
+                            "fontSize": "16px",
+                            "lineHeight": "1.55",
+                            "margin": "6px 0 0",
+                            "maxWidth": "60ch"
+                          },
+                          "blockId": "e95fa15a0",
+                          "dynamicValues": [
+                            {
+                              "key": "empty_text",
+                              "property": "innerHTML",
+                              "type": "key"
+                            }
+                          ],
+                          "element": "p",
+                          "innerHTML": "Sheets are listed here as soon as they are added."
+                        }
+                      ],
+                      "element": "div"
+                    }
+                  ],
+                  "element": "div",
+                  "mobileStyles": {
+                    "gap": "16px",
+                    "padding": "24px 20px"
+                  },
+                  "visibilityCondition": {
+                    "comesFrom": "dataScript",
+                    "key": "no_sheets"
+                  }
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "padding": "0px 20px"
+              }
+            }
+          ],
+          "element": "section",
+          "mobileStyles": {
+            "padding": "52px 0",
+            "scrollMarginTop": "124px"
+          },
+          "tabletStyles": {
+            "scrollMarginTop": "124px"
+          },
+          "visibilityCondition": {
+            "comesFrom": "dataScript",
+            "key": "material_found"
+          }
+        },
+        {
+          "attributes": {
+            "id": "materials"
+          },
+          "baseStyles": {
+            "alignItems": "center",
+            "backgroundColor": "var(--dsma-blue)",
+            "display": "flex",
+            "flexDirection": "column",
+            "padding": "80px 0px",
+            "scrollMarginTop": "80px",
+            "width": "100%"
+          },
+          "blockId": "93a5ca68e",
+          "blockName": "Other material types",
+          "children": [
+            {
+              "baseStyles": {
+                "boxSizing": "border-box",
+                "maxWidth": "1240px",
+                "padding": "0px 32px",
+                "width": "100%"
+              },
+              "blockId": "163940b46",
+              "children": [
+                {
+                  "baseStyles": {
+                    "color": "#FFFFFF",
+                    "fontFamily": "var(--dsma-font-heading)",
+                    "fontSize": "40px",
+                    "fontWeight": "400",
+                    "letterSpacing": "normal",
+                    "lineHeight": "1.1",
+                    "margin": "0 0 28px"
+                  },
+                  "blockId": "dc05f53eb",
+                  "dynamicValues": [
+                    {
+                      "key": "others_title",
+                      "property": "innerHTML",
+                      "type": "key"
+                    }
+                  ],
+                  "element": "h2",
+                  "innerHTML": "Other material types",
+                  "mobileStyles": {
+                    "fontSize": "30px",
+                    "margin": "0 0 20px"
+                  }
+                },
+                {
+                  "baseStyles": {
+                    "borderLeft": "1px solid rgba(255,255,255,.32)",
+                    "borderTop": "1px solid rgba(255,255,255,.32)",
+                    "boxSizing": "border-box",
+                    "display": "grid",
+                    "gridTemplateColumns": "repeat(4, minmax(0, 1fr))",
+                    "width": "100%"
+                  },
+                  "blockId": "3a5944ab4",
+                  "children": [
+                    {
+                      "attributes": {
+                        "href": "/home#materials"
+                      },
+                      "baseStyles": {
+                        "alignItems": "center",
+                        "borderBottom": "1px solid rgba(255,255,255,.32)",
+                        "borderRight": "1px solid rgba(255,255,255,.32)",
+                        "boxSizing": "border-box",
+                        "color": "#FFFFFF",
+                        "display": "flex",
+                        "focus-visible:outline": "2px solid var(--dsma-yellow)",
+                        "focus-visible:outlineOffset": "-4px",
+                        "fontFamily": "var(--dsma-font-heading)",
+                        "fontSize": "22px",
+                        "fontWeight": "400",
+                        "hover:backgroundColor": "var(--dsma-yellow)",
+                        "hover:color": "#14123A",
+                        "lineHeight": "1.15",
+                        "minHeight": "84px",
+                        "minWidth": "0px",
+                        "overflowWrap": "break-word",
+                        "padding": "16px 20px",
+                        "textDecoration": "none",
+                        "transition": "background-color .2s ease, color .2s ease"
+                      },
+                      "blockId": "19566dd10",
+                      "dynamicValues": [
+                        {
+                          "key": "name",
+                          "property": "innerHTML",
+                          "type": "key"
+                        },
+                        {
+                          "key": "url",
+                          "property": "href",
+                          "type": "attribute"
+                        }
+                      ],
+                      "element": "a",
+                      "innerHTML": "Silicon carbide",
+                      "mobileStyles": {
+                        "fontSize": "19px",
+                        "minHeight": "68px",
+                        "padding": "12px"
+                      },
+                      "tabletStyles": {
+                        "fontSize": "22px"
+                      }
+                    }
+                  ],
+                  "dataKey": {
+                    "key": "other_materials",
+                    "property": "innerHTML",
+                    "type": "key"
+                  },
+                  "element": "div",
+                  "isRepeaterBlock": true,
+                  "mobileStyles": {
+                    "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+                  }
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "padding": "0px 20px"
+              }
+            }
+          ],
+          "element": "section",
+          "mobileStyles": {
+            "padding": "52px 0",
+            "scrollMarginTop": "124px"
+          },
+          "tabletStyles": {
+            "scrollMarginTop": "124px"
+          }
+        },
+        {
+          "baseStyles": {
+            "backgroundColor": "var(--dsma-blue)",
+            "borderTop": "1px solid rgba(255,255,255,.28)",
+            "color": "#FFFFFF",
+            "padding": "64px 0 32px",
+            "width": "100%"
+          },
+          "blockId": "4b2f550d7",
+          "blockName": "Footer",
+          "children": [
+            {
+              "baseStyles": {
+                "boxSizing": "border-box",
+                "margin": "0 auto",
+                "maxWidth": "1240px",
+                "padding": "0 32px",
+                "width": "100%"
+              },
+              "blockId": "b666e9882",
+              "children": [
+                {
+                  "baseStyles": {
+                    "alignItems": "flex-end",
+                    "display": "flex",
+                    "flexWrap": "wrap",
+                    "gap": "32px 48px",
+                    "justifyContent": "space-between"
+                  },
+                  "blockId": "4818e0817",
+                  "children": [
+                    {
+                      "baseStyles": {
+                        "minWidth": "0px"
+                      },
+                      "blockId": "679e9bef9",
+                      "children": [
+                        {
+                          "baseStyles": {
+                            "color": "#FFFFFF",
+                            "fontFamily": "var(--dsma-font-heading)",
+                            "fontSize": "96px",
+                            "fontWeight": "400",
+                            "letterSpacing": "-0.01em",
+                            "lineHeight": ".95",
+                            "margin": "0"
+                          },
+                          "blockId": "81989959f",
+                          "element": "p",
+                          "innerHTML": "datasheet.ma",
+                          "mobileStyles": {
+                            "fontSize": "56px"
+                          },
+                          "tabletStyles": {
+                            "fontSize": "76px"
+                          }
+                        },
+                        {
+                          "baseStyles": {
+                            "color": "rgba(255,255,255,.86)",
+                            "fontSize": "17px",
+                            "lineHeight": "1.5",
+                            "margin": "12px 0 0"
+                          },
+                          "blockId": "b9ba8fae6",
+                          "element": "p",
+                          "innerHTML": "MA Material, DY Datasheet",
+                          "mobileStyles": {
+                            "fontSize": "16px"
+                          }
+                        }
+                      ],
+                      "element": "div"
+                    },
+                    {
+                      "attributes": {
+                        "aria-label": "Footer"
+                      },
+                      "baseStyles": {
+                        "display": "flex",
+                        "flexWrap": "wrap",
+                        "gap": "4px 28px"
+                      },
+                      "blockId": "9d9c0872e",
+                      "children": [
+                        {
+                          "attributes": {
+                            "href": "/home#materials"
+                          },
+                          "baseStyles": {
+                            "color": "#FFFFFF",
+                            "fontSize": "16px",
+                            "fontWeight": "500",
+                            "hover:color": "var(--dsma-yellow)",
+                            "padding": "8px 0",
+                            "textDecoration": "underline",
+                            "textDecorationThickness": "1px",
+                            "textUnderlineOffset": "5px",
+                            "transition": "color .2s ease"
+                          },
+                          "blockId": "d7e5de5cb",
+                          "element": "a",
+                          "innerHTML": "Material type"
+                        },
+                        {
+                          "attributes": {
+                            "href": "/home#categories"
+                          },
+                          "baseStyles": {
+                            "color": "#FFFFFF",
+                            "fontSize": "16px",
+                            "fontWeight": "500",
+                            "hover:color": "var(--dsma-yellow)",
+                            "padding": "8px 0",
+                            "textDecoration": "underline",
+                            "textDecorationThickness": "1px",
+                            "textUnderlineOffset": "5px",
+                            "transition": "color .2s ease"
+                          },
+                          "blockId": "2be4cadba",
+                          "element": "a",
+                          "innerHTML": "Categories"
+                        },
+                        {
+                          "attributes": {
+                            "href": "/home#manufacturers"
+                          },
+                          "baseStyles": {
+                            "color": "#FFFFFF",
+                            "fontSize": "16px",
+                            "fontWeight": "500",
+                            "hover:color": "var(--dsma-yellow)",
+                            "padding": "8px 0",
+                            "textDecoration": "underline",
+                            "textDecorationThickness": "1px",
+                            "textUnderlineOffset": "5px",
+                            "transition": "color .2s ease"
+                          },
+                          "blockId": "bdc6c67ef",
+                          "element": "a",
+                          "innerHTML": "Manufacturers"
+                        },
+                        {
+                          "attributes": {
+                            "href": "/home#index"
+                          },
+                          "baseStyles": {
+                            "color": "#FFFFFF",
+                            "fontSize": "16px",
+                            "fontWeight": "500",
+                            "hover:color": "var(--dsma-yellow)",
+                            "padding": "8px 0",
+                            "textDecoration": "underline",
+                            "textDecorationThickness": "1px",
+                            "textUnderlineOffset": "5px",
+                            "transition": "color .2s ease"
+                          },
+                          "blockId": "53b8740f6",
+                          "element": "a",
+                          "innerHTML": "Browse A to Z"
+                        }
+                      ],
+                      "element": "nav"
+                    }
+                  ],
+                  "element": "div"
+                },
+                {
+                  "baseStyles": {
+                    "borderTop": "1px solid rgba(255,255,255,.28)",
+                    "color": "rgba(255,255,255,.82)",
+                    "fontSize": "14px",
+                    "lineHeight": "1.5",
+                    "margin": "40px 0 0",
+                    "padding": "20px 0 0"
+                  },
+                  "blockId": "db1c90dd7",
+                  "element": "p",
+                  "innerHTML": "Manufacturer names and trademarks belong to their owners.",
+                  "mobileStyles": {
+                    "margin": "32px 0 0"
+                  }
+                }
+              ],
+              "element": "div",
+              "mobileStyles": {
+                "padding": "0 20px"
+              }
+            }
+          ],
+          "element": "footer",
+          "mobileStyles": {
+            "padding": "48px 0 28px"
+          }
+        }
+      ],
+      "element": "div",
+      "originalElement": "body"
+    }
+  ],
+  "page_data_script": "materials = [\n    {\"slug\": \"silicon\", \"name\": \"Silicon\", \"text\": \"The standard semiconductor for most electronic parts. It is used in microcontrollers, operational amplifiers, voltage regulators, MOSFETs, diodes and transistors.\"},\n    {\"slug\": \"silicon-carbide\", \"name\": \"Silicon Carbide\", \"text\": \"A wide bandgap semiconductor that handles high voltage and high temperature. It is used in power MOSFETs and Schottky diodes for chargers, inverters and motor drives.\"},\n    {\"slug\": \"gallium-nitride\", \"name\": \"Gallium Nitride\", \"text\": \"A wide bandgap semiconductor that switches fast with low losses. It is used in power transistors for compact supplies, in RF amplifiers and in blue and white LEDs.\"},\n    {\"slug\": \"gallium-arsenide\", \"name\": \"Gallium Arsenide\", \"text\": \"A compound semiconductor with high electron mobility. It is used in RF amplifiers, microwave switches, infrared LEDs and laser diodes.\"},\n    {\"slug\": \"silicon-germanium\", \"name\": \"Silicon Germanium\", \"text\": \"An alloy of silicon and germanium that makes faster transistors on silicon wafers. It is used in RF transceivers, low noise amplifiers and high speed communication ICs.\"},\n    {\"slug\": \"germanium\", \"name\": \"Germanium\", \"text\": \"The material of many early transistors, with a lower forward voltage than silicon. It is used in signal diodes, older audio transistors and infrared detectors.\"},\n    {\"slug\": \"indium-phosphide\", \"name\": \"Indium Phosphide\", \"text\": \"A compound semiconductor for very high frequencies and for light at fibre optic wavelengths. It is used in laser diodes, photodetectors and millimetre wave amplifiers.\"},\n    {\"slug\": \"ceramic\", \"name\": \"Ceramic\", \"text\": \"An insulating material rather than a semiconductor. It is used in capacitors, resonators, filters, resistor bodies and packages for parts that run hot.\"},\n]\n\nargs = frappe.form_dict\nwanted = (args.get(\"material\") or \"\").strip().lower()\n# The editor and its preview have no material in the address: show Silicon there.\nif not wanted or wanted.startswith(\"<\"):\n    wanted = \"silicon\"\nq = (args.get(\"q\") or \"\").strip()[:80]\n\ncurrent = None\nothers = []\nfor m in materials:\n    if m[\"slug\"] == wanted:\n        current = m\n    else:\n        others.append({\"name\": m[\"name\"], \"url\": \"/materials/\" + m[\"slug\"]})\n\nsheets = []\nif current:\n    others.append({\"name\": \"All materials\", \"url\": \"/home#materials\"})\n    filters = {\"collection\": \"Collection Datasheets\", \"published\": 1, \"data\": [\"like\", \"%\\\"\" + current[\"name\"] + \"\\\"%\"]}\n    if q:\n        filters[\"title\"] = [\"like\", \"%\" + q + \"%\"]\n    rows = frappe.db.get_all(\"Builder Collection Entry\", fields=[\"title\", \"slug\", \"data\", \"creation\"], filters=filters, order_by=\"creation desc\", limit=100)\n    for row in rows:\n        extra = row.data or {}\n        if isinstance(extra, str):\n            extra = frappe.parse_json(extra) or {}\n        if (extra.get(\"material_type\") or \"\").lower() != current[\"name\"].lower():\n            continue\n        sheets.append({\n            \"part\": row.title,\n            \"maker\": extra.get(\"manufacturer\") or \"\",\n            \"kind\": extra.get(\"category\") or \"\",\n            \"added\": str(row.creation)[:10],\n            \"page_url\": \"/datasheets/\" + (row.slug or \"\"),\n            \"pdf_url\": extra.get(\"pdf_link\") or \"\",\n        })\n\ndata.material_found = bool(current)\ndata.sheets = sheets\ndata.has_sheets = len(sheets) > 0\ndata.no_sheets = bool(current) and len(sheets) == 0\ndata.is_searching = bool(current and q)\ndata.search_term = q\ndata.other_materials = others\n\nif current:\n    data.title = current[\"name\"] + \" datasheets | datasheet.ma\"\n    data.material_name = current[\"name\"]\n    data.material_text = current[\"text\"]\n    data.clear_url = \"/materials/\" + current[\"slug\"] + \"#results\"\n    data.search_label = \"Part number in \" + current[\"name\"]\n    data.others_title = \"Other material types\"\n    data.results_title = current[\"name\"] + \" datasheets\"\n    data.empty_title = \"No \" + current[\"name\"] + \" datasheets yet\"\n    data.empty_text = \"Sheets are listed here as soon as they are added with this material type.\"\n    if q:\n        data.results_title = current[\"name\"] + \" results for \" + q\n        data.empty_title = \"No \" + current[\"name\"] + \" datasheet matches that\"\n        data.empty_text = \"Check the part number, or try just the first few characters.\"\nelse:\n    data.title = \"Material not found | datasheet.ma\"\n    data.material_name = \"Material not found\"\n    data.material_text = \"There is no material type at this address. Pick one of the eight below.\"\n    data.clear_url = \"/home\"\n    data.search_label = \"Part number\"\n    data.others_title = \"Material types\"\n    data.results_title = \"\"\n    data.empty_title = \"\"\n    data.empty_text = \"\"\n\nuser = frappe.session.user\nis_admin = user == \"Administrator\"\nif not is_admin and user != \"Guest\":\n    is_admin = bool(frappe.db.exists(\"Has Role\", {\"parent\": user, \"parenttype\": \"User\", \"role\": [\"in\", [\"System Manager\", \"Website Manager\"]]}))\ndata.upload_href = \"/home#upload\" if is_admin else \"/login?redirect-to=/home\"\n",
+  "page_title": "Material type",
+  "meta_description": "Datasheets listed by material type on datasheet.ma, with a part number search for each material.",
+  "authenticated_access": 0,
+  "disable_indexing": 0,
+  "project_folder": "",
+  "doctype": "Builder Page",
+  "client_scripts": [
+    {
+      "name": "vsp5lr01r2",
+      "creation": "2026-12-27 17:35:14.477243",
+      "modified": "2026-12-27 17:37:06.572624",
+      "docstatus": 0,
+      "idx": 1,
+      "builder_script": "Hero Photo Drift",
+      "parent": "page-b9411efb",
+      "parentfield": "client_scripts",
+      "parenttype": "Builder Page",
+      "doctype": "Builder Page Client Script"
+    }
+  ]
+}
